@@ -102,11 +102,16 @@ export default function Sidebar() {
       </div>
 
       {/* Footer info */}
-      <div className="mt-auto pt-6 border-t border-white/5 text-[10px] text-gray-500 flex items-center justify-between">
-        <span className="flex items-center gap-1">
-          <GraduationCap size={12} /> ENIAD Master IA
-        </span>
-        <span>v1.0.0</span>
+      <div className="mt-auto pt-6 border-t border-white/5 text-[10px] text-gray-500 flex flex-col gap-2">
+        <div className="flex items-center justify-between">
+          <span className="flex items-center gap-1">
+            <GraduationCap size={12} /> ENIAD Master IA
+          </span>
+          <span>v1.0.0</span>
+        </div>
+        <p className="text-[9px] text-gray-400 font-medium leading-relaxed text-left border-t border-white/5 pt-2">
+          Développé à l'aide de l'IA, sources et informations par <strong className="text-violet-300">TRARI Abdenour</strong>
+        </p>
       </div>
     </div>
   );
